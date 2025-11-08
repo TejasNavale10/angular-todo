@@ -1,0 +1,23 @@
+.priority-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &.priority-low {
+    background-color: #d5dbdb;
+    color: #2c3e50;
+  }
+
+  &.priority-medium {
+    background-color: #f39c12;
+    color: white;
+  }
+
+  &.priority-high {
+    background-color: #e74c3c;
+    color: white;
+  }
+}

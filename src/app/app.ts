@@ -1,12 +1,23 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  template: `
+    <main class="main-container">
+      <router-outlet></router-outlet>
+    </main>
+  `,
+  styles: [`
+    .main-container {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 1rem;
+    }
+  `]
 })
-export class App {
-  protected readonly title = signal('todolist');
+export class AppComponent {
+  title = 'todolist';
 }
